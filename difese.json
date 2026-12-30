@@ -1576,6 +1576,14 @@
      },
      "stars": 2,
      "trophies": -25
+    },
+    {
+     "destructionPercentage": 69,
+     "opponent": {
+      "name": "改善⚡️Eduard"
+     },
+     "stars": 2,
+     "trophies": -22
     }
    ],
    "su": 8
@@ -1605,6 +1613,14 @@
      },
      "stars": 1,
      "trophies": -13
+    },
+    {
+     "destructionPercentage": 98,
+     "opponent": {
+      "name": "Niffler"
+     },
+     "stars": 2,
+     "trophies": -32
     }
    ],
    "su": 8
@@ -1697,6 +1713,22 @@
      },
      "stars": 1,
      "trophies": -12
+    },
+    {
+     "destructionPercentage": 100,
+     "opponent": {
+      "name": "KD.™⚡EVIL DRAG⚡"
+     },
+     "stars": 3,
+     "trophies": -40
+    },
+    {
+     "destructionPercentage": 60,
+     "opponent": {
+      "name": "Moisés"
+     },
+     "stars": 1,
+     "trophies": -11
     }
    ],
    "su": 8

@@ -3134,7 +3134,64 @@
     }
    },
    "#98JCUV0C": {
-    "attacchi": {},
+    "attacchi": {
+     "20261230T091149#8YPCJG0UV": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "⚡️♣️Martin♣️⚡️"
+      },
+      "stars": 3,
+      "trophies": 40
+     },
+     "20261230T091531#Y0GGC00JU": {
+      "destructionPercentage": 99,
+      "opponent": {
+       "name": "AL¡ THAMER"
+      },
+      "stars": 2,
+      "trophies": 32
+     },
+     "20261230T091917#V82RV0RR": {
+      "destructionPercentage": 98,
+      "opponent": {
+       "name": "MEGATR⭕️N"
+      },
+      "stars": 2,
+      "trophies": 32
+     },
+     "20261230T092247#8VGU9U8UR": {
+      "destructionPercentage": 97,
+      "opponent": {
+       "name": "Lv.99 Samet"
+      },
+      "stars": 2,
+      "trophies": 31
+     },
+     "20261230T092602#QQ00VV2VU": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "Dêmóñs™ Äshù⚔️"
+      },
+      "stars": 3,
+      "trophies": 40
+     },
+     "20261230T093057#R8U9Q2V8": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "FIRAT"
+      },
+      "stars": 3,
+      "trophies": 40
+     },
+     "20261230T093351#20QY0JURQ": {
+      "destructionPercentage": 81,
+      "opponent": {
+       "name": "Eu-Aow-♥️☆☆★公主"
+      },
+      "stars": 2,
+      "trophies": 26
+     }
+    },
     "difese": {
      "20261230T075626#UL8JLR2G": {
       "destructionPercentage": 93,
@@ -3146,7 +3203,8 @@
      }
     },
     "inizio": {
-     "1": 5022
+     "1": 5022,
+     "8": 4956
     }
    },
    "#9CJRC2CYV": {
@@ -3159,10 +3217,19 @@
       },
       "stars": 2,
       "trophies": -25
+     },
+     "20261230T091334#29PLV9PY": {
+      "destructionPercentage": 69,
+      "opponent": {
+       "name": "改善⚡️Eduard"
+      },
+      "stars": 2,
+      "trophies": -22
      }
     },
     "inizio": {
-     "1": 5096
+     "1": 5096,
+     "2": 5096
     }
    },
    "#9UGYYLP2": {
@@ -3224,10 +3291,19 @@
       },
       "stars": 1,
       "trophies": -13
+     },
+     "20261230T083406#2LG8CU02": {
+      "destructionPercentage": 98,
+      "opponent": {
+       "name": "Niffler"
+      },
+      "stars": 2,
+      "trophies": -32
      }
     },
     "inizio": {
-     "7": 5040
+     "7": 5040,
+     "8": 5040
     }
    },
    "#G80GL0UG": {
@@ -3428,10 +3504,27 @@
       },
       "stars": 1,
       "trophies": -12
+     },
+     "20261230T085604#YC9RYYCUQ": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "KD.™⚡EVIL DRAG⚡"
+      },
+      "stars": 3,
+      "trophies": -40
+     },
+     "20261230T090625#28G2JLG9U": {
+      "destructionPercentage": 60,
+      "opponent": {
+       "name": "Moisés"
+      },
+      "stars": 1,
+      "trophies": -11
      }
     },
     "inizio": {
-     "1": 5030
+     "1": 5030,
+     "3": 5030
     }
    },
    "#VRJGVURG": {
@@ -3499,7 +3592,72 @@
     }
    },
    "#YCR2RVJQ": {
-    "attacchi": {},
+    "attacchi": {
+     "20261230T090253#PQP0V9URC": {
+      "destructionPercentage": 76,
+      "opponent": {
+       "name": "ANNAMALAI"
+      },
+      "stars": 2,
+      "trophies": 24
+     },
+     "20261230T090643#20CCG008C": {
+      "destructionPercentage": 86,
+      "opponent": {
+       "name": "Smohd04"
+      },
+      "stars": 2,
+      "trophies": 28
+     },
+     "20261230T091015#P9LY0L0JL": {
+      "destructionPercentage": 89,
+      "opponent": {
+       "name": "⚡SAİT AYDN⚡"
+      },
+      "stars": 2,
+      "trophies": 29
+     },
+     "20261230T091342#PPP9LPQ02": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "Ace"
+      },
+      "stars": 3,
+      "trophies": 40
+     },
+     "20261230T091701#G0RY09VV": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "KAWAUSO"
+      },
+      "stars": 3,
+      "trophies": 40
+     },
+     "20261230T092003#L8CLYYLRJ": {
+      "destructionPercentage": 70,
+      "opponent": {
+       "name": "CooL⚡Mr\"X"
+      },
+      "stars": 2,
+      "trophies": 22
+     },
+     "20261230T092338#2GQYQQJ28": {
+      "destructionPercentage": 85,
+      "opponent": {
+       "name": "⚔️ATC♻️SHADOW⚔️"
+      },
+      "stars": 2,
+      "trophies": 27
+     },
+     "20261230T092644#G9G92CQCQ": {
+      "destructionPercentage": 73,
+      "opponent": {
+       "name": "旺仔s"
+      },
+      "stars": 1,
+      "trophies": 13
+     }
+    },
     "difese": {
      "20261230T065806#2U8L9R8P8": {
       "destructionPercentage": 82,
@@ -3527,6 +3685,7 @@
      }
     },
     "inizio": {
+     "11": 4979,
      "3": 4979
     }
    },
@@ -3538,7 +3697,16 @@
     }
    },
    "#YR0YQ08G0": {
-    "attacchi": {},
+    "attacchi": {
+     "20261230T092404#2P9YVQ8J8": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "bat"
+      },
+      "stars": 3,
+      "trophies": 40
+     }
+    },
     "difese": {
      "20261230T063712#QR2JJQQV": {
       "destructionPercentage": 97,
@@ -3558,7 +3726,8 @@
      }
     },
     "inizio": {
-     "2": 5020
+     "2": 5020,
+     "3": 5020
     }
    }
   }
@@ -3566,23 +3735,22 @@
  "viste": {
   "#2RLRJR2LG": "20261230T054529",
   "#8CCQ92LY2": "20261230T032838",
-  "#98JCUV0C": "20261230T075626",
-  "#9CJRC2CYV": "20261230T071510",
-  "#9UGYYLP2": "20261230T075132",
+  "#98JCUV0C": "20261230T093351",
+  "#9CJRC2CYV": "20261230T091334",
+  "#9UGYYLP2": "20261230T083406",
   "#G80GL0UG": "20261230T075742",
   "#GCRQYPGG": "20261230T075154",
   "#GQ8JLLVVP": "20261230T074343",
-  "#L09GVC899": "20261230T075308",
+  "#L09GVC899": "20261230T084022",
   "#LY2Y22U99": "20261230T083513",
   "#PJJ29PCYQ": "20261230T052316",
   "#PQGL0R0L": "20261230T072015",
   "#PYJ8YVJP8": "20261230T041318",
-  "#UPUQRCQG": "20261230T070644",
+  "#UPUQRCQG": "20261230T090625",
   "#VRJGVURG": "20261230T054945",
-  "#Y09QRJ0QJ": "20261230T071343",
   "#Y2R92GV9J": "20261230T082433",
-  "#YCR2RVJQ": "20261230T082153",
+  "#YCR2RVJQ": "20261230T092644",
   "#YPU98P9G2": "20261230T041907",
-  "#YR0YQ08G0": "20261230T071212"
+  "#YR0YQ08G0": "20261230T092404"
  }
 }
