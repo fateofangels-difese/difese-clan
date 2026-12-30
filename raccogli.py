@@ -216,7 +216,10 @@ def prova(tag):
     print({k: v for k, v in p.items() if k in ("name", "trophies", "leagueTier") or "League" in k})
     log = chiedi(f"/players/{codice(tag)}/battlelog")
     log = log if isinstance(log, list) else log.get("items", [])
-    print("registro battaglie:", len(log), json.dumps(log[:2], ensure_ascii=False)[:900])
+    print("registro battaglie:", len(log), "campi:", sorted({k for b in log for k in b}))
+    for b in log:
+        if str(b.get("battleType", "")).upper() == "LEGEND":
+            print({k: v for k, v in b.items() if "oot" not in k and k != "armyShareCode"})
     stato = {"battaglie": {}, "viste": {}}
     print("registro del gruppo:", dal_gruppo(stato, tag, p))
     for d, g in sorted(stato["battaglie"].items()):
