@@ -3357,10 +3357,19 @@
       },
       "stars": 2,
       "trophies": -26
+     },
+     "20261230T105315#QJJYL08RC": {
+      "destructionPercentage": 56,
+      "opponent": {
+       "name": "BIR GORKHALI"
+      },
+      "stars": 2,
+      "trophies": -18
      }
     },
     "inizio": {
-     "5": 4964
+     "5": 4964,
+     "6": 4964
     }
    },
    "#GCRQYPGG": {
@@ -3594,10 +3603,19 @@
       },
       "stars": 2,
       "trophies": -31
+     },
+     "20261230T110030#8PGLVPGYQ": {
+      "destructionPercentage": 98,
+      "opponent": {
+       "name": "STRN Saihaan"
+      },
+      "stars": 2,
+      "trophies": -32
      }
     },
     "inizio": {
-     "2": 5065
+     "2": 5065,
+     "3": 5065
     }
    },
    "#YCR2RVJQ": {
@@ -3751,21 +3769,10 @@
   }
  },
  "viste": {
-  "#2RLRJR2LG": "20261230T094759",
   "#8CCQ92LY2": "20261230T032838",
-  "#9CJRC2CYV": "20261230T091334",
-  "#9UGYYLP2": "20261230T083406",
-  "#G80GL0UG": "20261230T075742",
-  "#GCRQYPGG": "20261230T075154",
+  "#G80GL0UG": "20261230T105315",
   "#GQ8JLLVVP": "20261230T094325",
-  "#LY2Y22U99": "20261230T083513",
-  "#PJJ29PCYQ": "20261230T052316",
-  "#PQGL0R0L": "20261230T072015",
-  "#PYJ8YVJP8": "20261230T041318",
-  "#UPUQRCQG": "20261230T090625",
   "#VRJGVURG": "20261230T054945",
-  "#Y2R92GV9J": "20261230T082433",
-  "#YCR2RVJQ": "20261230T094207",
-  "#YPU98P9G2": "20261230T041907"
+  "#Y2R92GV9J": "20261230T110030"
  }
 }

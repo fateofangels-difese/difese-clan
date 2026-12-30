@@ -1674,6 +1674,14 @@
      },
      "stars": 2,
      "trophies": -26
+    },
+    {
+     "destructionPercentage": 56,
+     "opponent": {
+      "name": "BIR GORKHALI"
+     },
+     "stars": 2,
+     "trophies": -18
     }
    ],
    "su": 8
@@ -1779,6 +1787,14 @@
      },
      "stars": 2,
      "trophies": -31
+    },
+    {
+     "destructionPercentage": 98,
+     "opponent": {
+      "name": "STRN Saihaan"
+     },
+     "stars": 2,
+     "trophies": -32
     }
    ],
    "su": 8
