@@ -1550,6 +1550,14 @@
      },
      "stars": 3,
      "trophies": -40
+    },
+    {
+     "destructionPercentage": 95,
+     "opponent": {
+      "name": "[187] Matej (2)"
+     },
+     "stars": 2,
+     "trophies": -31
     }
    ],
    "su": 8
@@ -1800,6 +1808,14 @@
      },
      "stars": 3,
      "trophies": -40
+    },
+    {
+     "destructionPercentage": 82,
+     "opponent": {
+      "name": "00.Squy"
+     },
+     "stars": 2,
+     "trophies": -26
     }
    ],
    "su": 8
