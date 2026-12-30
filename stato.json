@@ -3316,7 +3316,40 @@
     }
    },
    "#G80GL0UG": {
-    "attacchi": {},
+    "attacchi": {
+     "20261230T135142#PV8QP8QV": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "Minh-SD"
+      },
+      "stars": 3,
+      "trophies": 40
+     },
+     "20261230T135415#C02JR80V": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "JungHun"
+      },
+      "stars": 3,
+      "trophies": 40
+     },
+     "20261230T135716#LPQ9JYPUG": {
+      "destructionPercentage": 80,
+      "opponent": {
+       "name": "EternL"
+      },
+      "stars": 1,
+      "trophies": 13
+     },
+     "20261230T141800#2LY8YJ9Q2": {
+      "destructionPercentage": 74,
+      "opponent": {
+       "name": "DANN"
+      },
+      "stars": 1,
+      "trophies": 13
+     }
+    },
     "difese": {
      "20261230T053021#L2P0C9L2V": {
       "destructionPercentage": 100,
@@ -3365,9 +3398,18 @@
       },
       "stars": 2,
       "trophies": -18
+     },
+     "20261230T142600#JQP20GJJ": {
+      "destructionPercentage": 98,
+      "opponent": {
+       "name": "Mei."
+      },
+      "stars": 2,
+      "trophies": -32
      }
     },
     "inizio": {
+     "11": 4964,
      "5": 4964,
      "6": 4964
     }
@@ -3770,7 +3812,7 @@
  },
  "viste": {
   "#8CCQ92LY2": "20261230T112930",
-  "#G80GL0UG": "20261230T105315",
-  "#GQ8JLLVVP": "20261230T123722"
+  "#G80GL0UG": "20261230T143505",
+  "#GQ8JLLVVP": "20261230T134532"
  }
 }

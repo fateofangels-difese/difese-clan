@@ -1682,6 +1682,14 @@
      },
      "stars": 2,
      "trophies": -18
+    },
+    {
+     "destructionPercentage": 98,
+     "opponent": {
+      "name": "Mei."
+     },
+     "stars": 2,
+     "trophies": -32
     }
    ],
    "su": 8
