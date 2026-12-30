@@ -1,0 +1,3588 @@
+{
+ "battaglie": {
+  "2026-12-21": {
+   "#GQ8JLLVVP": {
+    "attacchi": {},
+    "buco": true,
+    "difese": {}
+   },
+   "#LY2Y22U99": {
+    "attacchi": {},
+    "buco": true,
+    "difese": {}
+   }
+  },
+  "2026-12-24": {
+   "#2RLRJR2LG": {
+    "attacchi": {},
+    "buco": true,
+    "difese": {}
+   },
+   "#8CCQ92LY2": {
+    "attacchi": {},
+    "buco": true,
+    "difese": {}
+   },
+   "#Y09QRJ0QJ": {
+    "attacchi": {},
+    "buco": true,
+    "difese": {}
+   },
+   "#Y2R92GV9J": {
+    "attacchi": {},
+    "buco": true,
+    "difese": {}
+   }
+  },
+  "2026-12-25": {
+   "#VRJGVURG": {
+    "attacchi": {},
+    "buco": true,
+    "difese": {}
+   },
+   "#YCR2RVJQ": {
+    "attacchi": {},
+    "buco": true,
+    "difese": {}
+   }
+  },
+  "2026-12-26": {
+   "#98JCUV0C": {
+    "attacchi": {},
+    "buco": true,
+    "difese": {}
+   },
+   "#G80GL0UG": {
+    "attacchi": {},
+    "buco": true,
+    "difese": {}
+   },
+   "#GCRQYPGG": {
+    "attacchi": {},
+    "buco": true,
+    "difese": {}
+   },
+   "#YR0YQ08G0": {
+    "attacchi": {},
+    "buco": true,
+    "difese": {}
+   }
+  },
+  "2026-12-27": {
+   "#98JCUV0C": {
+    "attacchi": {},
+    "difese": {
+     "20261228T041105#9J98UYP89": {
+      "destructionPercentage": 74,
+      "opponent": {
+       "name": "RNG ERIK"
+      },
+      "stars": 2,
+      "trophies": -24
+     }
+    }
+   },
+   "#9CJRC2CYV": {
+    "attacchi": {},
+    "buco": true,
+    "difese": {}
+   },
+   "#9UGYYLP2": {
+    "attacchi": {},
+    "buco": true,
+    "difese": {}
+   },
+   "#L09GVC899": {
+    "attacchi": {},
+    "buco": true,
+    "difese": {}
+   },
+   "#UPUQRCQG": {
+    "attacchi": {},
+    "buco": true,
+    "difese": {}
+   },
+   "#VRJGVURG": {
+    "attacchi": {},
+    "difese": {
+     "20261227T143948#9YC8LLVGR": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "ＢａｋａＳａｍａ"
+      },
+      "stars": 3,
+      "trophies": -40
+     },
+     "20261227T201226#VUJ8GRYY": {
+      "destructionPercentage": 94,
+      "opponent": {
+       "name": "Gatorrr"
+      },
+      "stars": 2,
+      "trophies": -30
+     },
+     "20261227T215117#8QPJYY29P": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "2L4S Art8"
+      },
+      "stars": 3,
+      "trophies": -40
+     }
+    }
+   }
+  },
+  "2026-12-28": {
+   "#98JCUV0C": {
+    "attacchi": {
+     "20261228T111928#9QJ2J8QP": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "• SAKO •"
+      },
+      "stars": 3,
+      "trophies": 40
+     },
+     "20261228T112603#YGVGLRJU": {
+      "destructionPercentage": 92,
+      "opponent": {
+       "name": "sung-e"
+      },
+      "stars": 2,
+      "trophies": 30
+     },
+     "20261228T112939#8UY0RYQP": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "DL✨Jesse"
+      },
+      "stars": 3,
+      "trophies": 40
+     },
+     "20261228T113350#LP0V0UC": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "Chip"
+      },
+      "stars": 3,
+      "trophies": 40
+     },
+     "20261228T113735#80UVPLL9": {
+      "destructionPercentage": 75,
+      "opponent": {
+       "name": "TBB♾️Billy"
+      },
+      "stars": 1,
+      "trophies": 13
+     },
+     "20261228T114209#8RV9Q0RY": {
+      "destructionPercentage": 82,
+      "opponent": {
+       "name": "P.F.K⚜️羽醉"
+      },
+      "stars": 2,
+      "trophies": 26
+     },
+     "20261228T114552#8CUQY89R": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "yango"
+      },
+      "stars": 3,
+      "trophies": 40
+     },
+     "20261228T115123#RJ2GYJU": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "៚N.O.N៚S.M.N"
+      },
+      "stars": 3,
+      "trophies": 40
+     }
+    },
+    "difese": {
+     "20261228T055133#8Q9QJJJQ": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "Leminhade ^^"
+      },
+      "stars": 3,
+      "trophies": -40
+     },
+     "20261228T075912#LCQQQLY8": {
+      "destructionPercentage": 99,
+      "opponent": {
+       "name": "BARIŞ"
+      },
+      "stars": 2,
+      "trophies": -32
+     },
+     "20261228T103839#2JRCG0V2": {
+      "destructionPercentage": 97,
+      "opponent": {
+       "name": "Sây Chấu"
+      },
+      "stars": 2,
+      "trophies": -31
+     },
+     "20261228T144931#PRRLRJCR": {
+      "destructionPercentage": 83,
+      "opponent": {
+       "name": "⚡️冠军⚡️亗Pakø亗"
+      },
+      "stars": 2,
+      "trophies": -27
+     },
+     "20261228T172910#Q89JYLUJ": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "Adrii 13"
+      },
+      "stars": 3,
+      "trophies": -40
+     },
+     "20261228T190616#8UJ88LPC": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "west Queen"
+      },
+      "stars": 3,
+      "trophies": -40
+     },
+     "20261229T013830#9UJL9P9R": {
+      "destructionPercentage": 84,
+      "opponent": {
+       "name": "『LD』ALAN$ 亗"
+      },
+      "stars": 2,
+      "trophies": -27
+     }
+    }
+   },
+   "#9CJRC2CYV": {
+    "attacchi": {
+     "20261228T114528#9GP9J8UGV": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "Dessy_FR"
+      },
+      "stars": 3,
+      "trophies": 40
+     },
+     "20261228T115223#90CJP2QGC": {
+      "destructionPercentage": 91,
+      "opponent": {
+       "name": "◆SaN Rafael◆"
+      },
+      "stars": 2,
+      "trophies": 29
+     },
+     "20261228T115556#999GRCC89": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "完美世界"
+      },
+      "stars": 3,
+      "trophies": 40
+     },
+     "20261228T120348#98G9RQLYG": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "HendrikLamaar"
+      },
+      "stars": 3,
+      "trophies": 40
+     },
+     "20261228T121022#PPYQQG2VJ": {
+      "destructionPercentage": 93,
+      "opponent": {
+       "name": "Yiğit"
+      },
+      "stars": 1,
+      "trophies": 15
+     },
+     "20261228T121325#9JLU02922": {
+      "destructionPercentage": 93,
+      "opponent": {
+       "name": "EL GUERRERO"
+      },
+      "stars": 2,
+      "trophies": 30
+     },
+     "20261228T121706#8CQVUJQQ9": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "✿･ﾟＭＩＭ ﾟ･✿"
+      },
+      "stars": 3,
+      "trophies": 40
+     },
+     "20261228T122017#9R9YCUCVU": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "ＬＥＧєи∂™★★★"
+      },
+      "stars": 3,
+      "trophies": 40
+     }
+    },
+    "difese": {
+     "20261228T100652#P2Y9QCLVL": {
+      "destructionPercentage": 87,
+      "opponent": {
+       "name": "✨INDIAN❤️AJMAL✨"
+      },
+      "stars": 1,
+      "trophies": -14
+     },
+     "20261228T111045#9UYCJVPL2": {
+      "destructionPercentage": 70,
+      "opponent": {
+       "name": "KARAN"
+      },
+      "stars": 1,
+      "trophies": -12
+     },
+     "20261228T123004#Y0GGC00JU": {
+      "destructionPercentage": 87,
+      "opponent": {
+       "name": "AL¡ THAMER"
+      },
+      "stars": 1,
+      "trophies": -14
+     },
+     "20261228T141836#PUVYGJL9C": {
+      "destructionPercentage": 92,
+      "opponent": {
+       "name": "Daigen JP"
+      },
+      "stars": 2,
+      "trophies": -30
+     },
+     "20261228T175453#9JQPUGU9P": {
+      "destructionPercentage": 96,
+      "opponent": {
+       "name": "Manvik"
+      },
+      "stars": 2,
+      "trophies": -31
+     },
+     "20261228T225315#9L0GVC2U9": {
+      "destructionPercentage": 83,
+      "opponent": {
+       "name": "NIKLAUS"
+      },
+      "stars": 2,
+      "trophies": -27
+     },
+     "20261228T233452#PUR8UCYJC": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "Erivaldo"
+      },
+      "stars": 3,
+      "trophies": -40
+     }
+    }
+   },
+   "#9UGYYLP2": {
+    "attacchi": {
+     "20261228T083753#LQPP0RCL": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "@lihandro"
+      },
+      "stars": 3,
+      "trophies": 40
+     },
+     "20261228T084056#22RG8YU0": {
+      "destructionPercentage": 90,
+      "opponent": {
+       "name": "(豪仔)"
+      },
+      "stars": 1,
+      "trophies": 14
+     },
+     "20261228T084332#2JGQJU9U": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "純愛戰神"
+      },
+      "stars": 3,
+      "trophies": 40
+     },
+     "20261228T084629#QUPGYUVC": {
+      "destructionPercentage": 92,
+      "opponent": {
+       "name": "Kai - Master"
+      },
+      "stars": 2,
+      "trophies": 30
+     }
+    },
+    "difese": {
+     "20261228T150547#82LQQQ09": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "عبدالقادر"
+      },
+      "stars": 3,
+      "trophies": -40
+     },
+     "20261228T155929#VLUJUR9": {
+      "destructionPercentage": 73,
+      "opponent": {
+       "name": "Kamikaze"
+      },
+      "stars": 2,
+      "trophies": -23
+     },
+     "20261228T185446#Y8JR0PCR": {
+      "destructionPercentage": 61,
+      "opponent": {
+       "name": "[VAD] Hawk"
+      },
+      "stars": 2,
+      "trophies": -19
+     },
+     "20261228T190255#9RVUGUQV": {
+      "destructionPercentage": 90,
+      "opponent": {
+       "name": "ExCaLiBuR"
+      },
+      "stars": 2,
+      "trophies": -29
+     },
+     "20261228T210341#YUVG9Q8Q": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "tony0695"
+      },
+      "stars": 3,
+      "trophies": -40
+     },
+     "20261229T030109#PVLCLYVY": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "pablo"
+      },
+      "stars": 3,
+      "trophies": -40
+     }
+    }
+   },
+   "#G80GL0UG": {
+    "attacchi": {
+     "20261228T214736#9L9YV0V9": {
+      "destructionPercentage": 80,
+      "opponent": {
+       "name": "Vitallone"
+      },
+      "stars": 1,
+      "trophies": 13
+     },
+     "20261228T215028#CQ02GLQY": {
+      "destructionPercentage": 97,
+      "opponent": {
+       "name": "Lalo"
+      },
+      "stars": 1,
+      "trophies": 15
+     },
+     "20261228T215355#80QQGGCV0": {
+      "destructionPercentage": 71,
+      "opponent": {
+       "name": "raulmg10"
+      },
+      "stars": 2,
+      "trophies": 23
+     },
+     "20261228T215712#L98G92YQU": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "Ale O Encanador"
+      },
+      "stars": 3,
+      "trophies": 40
+     },
+     "20261228T220143#208GVPV0R": {
+      "destructionPercentage": 92,
+      "opponent": {
+       "name": "Sin"
+      },
+      "stars": 2,
+      "trophies": 30
+     }
+    },
+    "difese": {
+     "20261228T175141#Y0L8U9P8": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "SST Anführer"
+      },
+      "stars": 3,
+      "trophies": -40
+     },
+     "20261228T180143#9YJPVG2": {
+      "destructionPercentage": 97,
+      "opponent": {
+       "name": "javichu"
+      },
+      "stars": 2,
+      "trophies": -31
+     },
+     "20261228T185815#VPC0PRG": {
+      "destructionPercentage": 81,
+      "opponent": {
+       "name": "Fire™️"
+      },
+      "stars": 2,
+      "trophies": -26
+     }
+    }
+   },
+   "#GCRQYPGG": {
+    "attacchi": {
+     "20261228T134557#LPUGQ90P": {
+      "destructionPercentage": 95,
+      "opponent": {
+       "name": "ᴀʙᴏ ꜱᴀᴛᴛᴀᴍ"
+      },
+      "stars": 2,
+      "trophies": 31
+     },
+     "20261228T134920#Q8PPJLJY": {
+      "destructionPercentage": 80,
+      "opponent": {
+       "name": "밍규님"
+      },
+      "stars": 2,
+      "trophies": 26
+     },
+     "20261228T135251#RLP20YVU": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "GON3"
+      },
+      "stars": 3,
+      "trophies": 40
+     },
+     "20261228T135637#U8P8989C": {
+      "destructionPercentage": 90,
+      "opponent": {
+       "name": "南帝"
+      },
+      "stars": 2,
+      "trophies": 29
+     },
+     "20261228T140022#C0C2UU9R": {
+      "destructionPercentage": 93,
+      "opponent": {
+       "name": "Doomsday"
+      },
+      "stars": 2,
+      "trophies": 30
+     },
+     "20261228T140516#LYPQRQP8": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "nolucknoskil93™"
+      },
+      "stars": 3,
+      "trophies": 40
+     },
+     "20261228T141335#JQVLUQUR": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "andrey waret"
+      },
+      "stars": 3,
+      "trophies": 40
+     },
+     "20261228T141743#R99PR98J": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "GOD’S⚡️Julen"
+      },
+      "stars": 3,
+      "trophies": 40
+     }
+    },
+    "difese": {
+     "20261228T082037#JUUUYYCG": {
+      "destructionPercentage": 99,
+      "opponent": {
+       "name": "dhruv"
+      },
+      "stars": 1,
+      "trophies": -15
+     },
+     "20261228T105212#CR20G9RG": {
+      "destructionPercentage": 92,
+      "opponent": {
+       "name": "kuks"
+      },
+      "stars": 2,
+      "trophies": -30
+     },
+     "20261228T161730#YGQG2YL0": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "Stolensoul"
+      },
+      "stars": 3,
+      "trophies": -40
+     },
+     "20261228T181233#YRJ2GGVL": {
+      "destructionPercentage": 99,
+      "opponent": {
+       "name": "SST DinOmiKs"
+      },
+      "stars": 2,
+      "trophies": -32
+     },
+     "20261228T192133#YCLGPG2V": {
+      "destructionPercentage": 65,
+      "opponent": {
+       "name": "thomas2"
+      },
+      "stars": 2,
+      "trophies": -21
+     },
+     "20261229T001823#LP2YL9Q0": {
+      "destructionPercentage": 95,
+      "opponent": {
+       "name": "✮Pinoy✮Ash✮"
+      },
+      "stars": 2,
+      "trophies": -31
+     }
+    }
+   },
+   "#L09GVC899": {
+    "attacchi": {},
+    "difese": {
+     "20261228T061059#LG0U9CVU9": {
+      "destructionPercentage": 91,
+      "opponent": {
+       "name": "BLUE"
+      },
+      "stars": 2,
+      "trophies": -29
+     },
+     "20261228T104917#YJ9QLYG0R": {
+      "destructionPercentage": 92,
+      "opponent": {
+       "name": "VNP♦️H.Linh"
+      },
+      "stars": 2,
+      "trophies": -30
+     },
+     "20261228T122222#YJYLLPYCJ": {
+      "destructionPercentage": 89,
+      "opponent": {
+       "name": "『BRI』SARUT"
+      },
+      "stars": 2,
+      "trophies": -29
+     },
+     "20261228T222124#YCLLC282V": {
+      "destructionPercentage": 76,
+      "opponent": {
+       "name": "Training"
+      },
+      "stars": 2,
+      "trophies": -24
+     },
+     "20261228T224125#LCLUUJL9R": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "bambi"
+      },
+      "stars": 3,
+      "trophies": -40
+     },
+     "20261229T015012#LVY8Y90PJ": {
+      "destructionPercentage": 93,
+      "opponent": {
+       "name": "악몽"
+      },
+      "stars": 2,
+      "trophies": -30
+     },
+     "20261229T023205#L9LYGQP0G": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "RZ-Np."
+      },
+      "stars": 3,
+      "trophies": -40
+     }
+    }
+   },
+   "#UPUQRCQG": {
+    "attacchi": {
+     "20261228T192458#J2ULYG98": {
+      "destructionPercentage": 74,
+      "opponent": {
+       "name": "Scotty"
+      },
+      "stars": 1,
+      "trophies": 13
+     },
+     "20261228T192757#UGUP0YG2": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "EZ⚡️Chep⚡️"
+      },
+      "stars": 3,
+      "trophies": 40
+     },
+     "20261228T193054#JVVGRRRG": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "Leonardo"
+      },
+      "stars": 3,
+      "trophies": 40
+     },
+     "20261228T193402#29CLL0099": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "Harige Satario"
+      },
+      "stars": 3,
+      "trophies": 40
+     },
+     "20261228T195256#J982R00V": {
+      "destructionPercentage": 90,
+      "opponent": {
+       "name": "{ѕѕ}⚡️єт"
+      },
+      "stars": 2,
+      "trophies": 29
+     },
+     "20261228T195557#GR2CRQJ9": {
+      "destructionPercentage": 68,
+      "opponent": {
+       "name": "GoldenWind"
+      },
+      "stars": 2,
+      "trophies": 22
+     },
+     "20261228T195942#28J9VYQ8L": {
+      "destructionPercentage": 96,
+      "opponent": {
+       "name": "탕평영조이금"
+      },
+      "stars": 1,
+      "trophies": 15
+     },
+     "20261228T200234#V9P9LCLP": {
+      "destructionPercentage": 91,
+      "opponent": {
+       "name": "ZOOS STARs"
+      },
+      "stars": 2,
+      "trophies": 29
+     }
+    },
+    "difese": {
+     "20261228T055633#C2V0QJ9C": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "myers"
+      },
+      "stars": 3,
+      "trophies": -40
+     },
+     "20261228T111629#CVRYC2JL": {
+      "destructionPercentage": 95,
+      "opponent": {
+       "name": "169"
+      },
+      "stars": 2,
+      "trophies": -31
+     },
+     "20261228T113426#J2L0YUVJ": {
+      "destructionPercentage": 88,
+      "opponent": {
+       "name": "⛔️✨NB I IVAN✨⛔️"
+      },
+      "stars": 2,
+      "trophies": -28
+     },
+     "20261228T125143#C2PL2UVG": {
+      "destructionPercentage": 81,
+      "opponent": {
+       "name": "Rek"
+      },
+      "stars": 2,
+      "trophies": -26
+     },
+     "20261228T232116#292CYC0GV": {
+      "destructionPercentage": 88,
+      "opponent": {
+       "name": "Salva89"
+      },
+      "stars": 1,
+      "trophies": -14
+     },
+     "20261229T021132#20RJU08VY": {
+      "destructionPercentage": 87,
+      "opponent": {
+       "name": "信瑪莉亞得永生"
+      },
+      "stars": 2,
+      "trophies": -28
+     },
+     "20261229T041336#22UY9Y92Q": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "팔불출"
+      },
+      "stars": 3,
+      "trophies": -40
+     }
+    }
+   },
+   "#VRJGVURG": {
+    "attacchi": {
+     "20261228T193006#28L8RLCGU": {
+      "destructionPercentage": 90,
+      "opponent": {
+       "name": "TES⭐️SaBo"
+      },
+      "stars": 1,
+      "trophies": 14
+     },
+     "20261228T194526#JP9QGJC8": {
+      "destructionPercentage": 18,
+      "opponent": {
+       "name": "예수✨W • Antunes"
+      },
+      "stars": 0,
+      "trophies": 1
+     },
+     "20261228T195054#280GUPVJ0": {
+      "destructionPercentage": 90,
+      "opponent": {
+       "name": "IP☠️NotAffrq"
+      },
+      "stars": 2,
+      "trophies": 29
+     },
+     "20261228T195340#28UUQQU80": {
+      "destructionPercentage": 91,
+      "opponent": {
+       "name": "✨Шурик ＦＯＣＵＳ✨"
+      },
+      "stars": 1,
+      "trophies": 15
+     },
+     "20261228T195641#UJVRRV99": {
+      "destructionPercentage": 96,
+      "opponent": {
+       "name": "Sehzade"
+      },
+      "stars": 1,
+      "trophies": 15
+     },
+     "20261228T195953#UVQ0R8CV": {
+      "destructionPercentage": 90,
+      "opponent": {
+       "name": "どぶねずみ"
+      },
+      "stars": 1,
+      "trophies": 14
+     },
+     "20261228T200239#282892JJP": {
+      "destructionPercentage": 73,
+      "opponent": {
+       "name": "2 3 99 殉教者だから"
+      },
+      "stars": 2,
+      "trophies": 23
+     }
+    },
+    "difese": {
+     "20261228T055951#2L829JQ0Y": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "Te|<le|<"
+      },
+      "stars": 3,
+      "trophies": -40
+     },
+     "20261228T135920#22LVYVR89": {
+      "destructionPercentage": 94,
+      "opponent": {
+       "name": "Maikelele:)"
+      },
+      "stars": 2,
+      "trophies": -30
+     },
+     "20261228T143206#28JPJCYUV": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "Warlord"
+      },
+      "stars": 3,
+      "trophies": -40
+     },
+     "20261228T154854#2YRYUVR99": {
+      "destructionPercentage": 82,
+      "opponent": {
+       "name": "Rohnischel"
+      },
+      "stars": 2,
+      "trophies": -26
+     },
+     "20261228T205051#U9890RJQ": {
+      "destructionPercentage": 91,
+      "opponent": {
+       "name": "König Hugo"
+      },
+      "stars": 2,
+      "trophies": -29
+     },
+     "20261228T211045#VUUPLYC8": {
+      "destructionPercentage": 83,
+      "opponent": {
+       "name": "its_7amo0od"
+      },
+      "stars": 2,
+      "trophies": -27
+     }
+    }
+   },
+   "#Y09QRJ0QJ": {
+    "attacchi": {
+     "20261228T141030#P9U9GPVUJ": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "Nevin"
+      },
+      "stars": 3,
+      "trophies": 40
+     },
+     "20261228T141340#P08Q9LV0Q": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "♦️S.D.N♦️×͜×BOB"
+      },
+      "stars": 3,
+      "trophies": 40
+     },
+     "20261228T142456#9UCG8CGLY": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "✨ＨＡＲＰＵＴ❤️０１✨"
+      },
+      "stars": 3,
+      "trophies": 40
+     },
+     "20261228T142911#PP2LPLJYU": {
+      "destructionPercentage": 92,
+      "opponent": {
+       "name": "✮Pinoy✮Finn✮"
+      },
+      "stars": 2,
+      "trophies": 30
+     },
+     "20261228T143256#9V9Y9R9J0": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "NocTyronSam"
+      },
+      "stars": 3,
+      "trophies": 40
+     },
+     "20261228T144704#L9CJ2RC9J": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "ISharted"
+      },
+      "stars": 3,
+      "trophies": 40
+     },
+     "20261228T145308#PJLP9LGJR": {
+      "destructionPercentage": 86,
+      "opponent": {
+       "name": "PRIYANSHU"
+      },
+      "stars": 1,
+      "trophies": 14
+     },
+     "20261228T152513#YYRCG88RL": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "⚔️Enzo⚔️"
+      },
+      "stars": 3,
+      "trophies": 40
+     }
+    },
+    "difese": {
+     "20261228T063523#P8J02YR2P": {
+      "destructionPercentage": 98,
+      "opponent": {
+       "name": "Vô Tình♠️MAD"
+      },
+      "stars": 2,
+      "trophies": -32
+     },
+     "20261228T134337#9JJG2QQ2Y": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "Respect'*"
+      },
+      "stars": 3,
+      "trophies": -40
+     },
+     "20261228T141816#9JJ2J8RUP": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "江上✨Fish"
+      },
+      "stars": 3,
+      "trophies": -40
+     },
+     "20261228T162223#Y2VV9RPGY": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "KRONOS"
+      },
+      "stars": 3,
+      "trophies": -40
+     },
+     "20261229T021603#P0Q2JLPGP": {
+      "destructionPercentage": 91,
+      "opponent": {
+       "name": "狼族✨涵涵迷弟小辉"
+      },
+      "stars": 1,
+      "trophies": -15
+     },
+     "20261229T025209#PJRUY20R9": {
+      "destructionPercentage": 97,
+      "opponent": {
+       "name": "VAE Max"
+      },
+      "stars": 2,
+      "trophies": -31
+     }
+    }
+   },
+   "#Y2R92GV9J": {
+    "attacchi": {
+     "20261228T153513#9UC0Y0V2R": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "VicToriouX"
+      },
+      "stars": 3,
+      "trophies": 40
+     },
+     "20261228T160553#YCCYPUQYP": {
+      "destructionPercentage": 98,
+      "opponent": {
+       "name": "shark"
+      },
+      "stars": 2,
+      "trophies": 32
+     },
+     "20261228T165700#YJV9VC9PY": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "乂MaDпЗsS⚡️"
+      },
+      "stars": 3,
+      "trophies": 40
+     },
+     "20261228T170127#P88L9GGRC": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "imnotningning"
+      },
+      "stars": 3,
+      "trophies": 40
+     },
+     "20261228T185329#PG8QUJ9QP": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "S H A N N N"
+      },
+      "stars": 3,
+      "trophies": 40
+     },
+     "20261228T214355#YRJRC0YUL": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "❕™Brave✨Heart™❕"
+      },
+      "stars": 3,
+      "trophies": 40
+     },
+     "20261228T215105#YGQQJ0PG2": {
+      "destructionPercentage": 87,
+      "opponent": {
+       "name": "Krax mini"
+      },
+      "stars": 2,
+      "trophies": 28
+     },
+     "20261228T215353#9V9RQRYPQ": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "Keta weta"
+      },
+      "stars": 3,
+      "trophies": 40
+     }
+    },
+    "difese": {
+     "20261228T115036#L0VPJU0YJ": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "쭌상이"
+      },
+      "stars": 3,
+      "trophies": -40
+     },
+     "20261228T120721#L00GVPPLJ": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "✿νητɧαηɧτσàη✿"
+      },
+      "stars": 3,
+      "trophies": -40
+     },
+     "20261228T141642#PQLLG0Q8U": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "TyrannTim"
+      },
+      "stars": 3,
+      "trophies": -40
+     },
+     "20261228T155135#L2JG2P2GU": {
+      "destructionPercentage": 98,
+      "opponent": {
+       "name": "UD⚡️Niumo"
+      },
+      "stars": 2,
+      "trophies": -32
+     },
+     "20261228T192505#YCGLY8ULV": {
+      "destructionPercentage": 85,
+      "opponent": {
+       "name": "ابو يحيى 2"
+      },
+      "stars": 2,
+      "trophies": -27
+     },
+     "20261228T204313#PJUULLV20": {
+      "destructionPercentage": 99,
+      "opponent": {
+       "name": "rags"
+      },
+      "stars": 2,
+      "trophies": -32
+     }
+    }
+   },
+   "#YCR2RVJQ": {
+    "attacchi": {
+     "20261228T142313#L9P8LQ2L": {
+      "destructionPercentage": 95,
+      "opponent": {
+       "name": "ﮩ٨ـﮩﮩ٨ـ⓻ﮩ٨ـﮩﮩ٨ـ"
+      },
+      "stars": 2,
+      "trophies": 31
+     },
+     "20261228T142806#G9PYY9J8": {
+      "destructionPercentage": 69,
+      "opponent": {
+       "name": "puroosso"
+      },
+      "stars": 2,
+      "trophies": 22
+     },
+     "20261228T143129#P8VPYVGR": {
+      "destructionPercentage": 80,
+      "opponent": {
+       "name": "豪Hao❄️K#U$H™️"
+      },
+      "stars": 2,
+      "trophies": 26
+     },
+     "20261228T143437#GGPP00L2": {
+      "destructionPercentage": 98,
+      "opponent": {
+       "name": "IceCold"
+      },
+      "stars": 2,
+      "trophies": 32
+     },
+     "20261228T143844#GRVYLGCC": {
+      "destructionPercentage": 83,
+      "opponent": {
+       "name": "因一’ganm"
+      },
+      "stars": 2,
+      "trophies": 27
+     },
+     "20261228T144152#8V08ULG8": {
+      "destructionPercentage": 77,
+      "opponent": {
+       "name": "『E3』xiMjoD."
+      },
+      "stars": 2,
+      "trophies": 25
+     },
+     "20261228T144519#YQ8Q28QG": {
+      "destructionPercentage": 96,
+      "opponent": {
+       "name": "쏜쏜쏜"
+      },
+      "stars": 2,
+      "trophies": 31
+     },
+     "20261228T144922#G9VQCC9R": {
+      "destructionPercentage": 81,
+      "opponent": {
+       "name": "연두"
+      },
+      "stars": 2,
+      "trophies": 26
+     }
+    },
+    "difese": {
+     "20261228T110335#8CR0JVPY": {
+      "destructionPercentage": 74,
+      "opponent": {
+       "name": "Huango"
+      },
+      "stars": 2,
+      "trophies": -24
+     },
+     "20261228T161540#QRJ8RCRP": {
+      "destructionPercentage": 85,
+      "opponent": {
+       "name": "upclawdamus"
+      },
+      "stars": 2,
+      "trophies": -27
+     },
+     "20261228T200039#GJUPVVRY": {
+      "destructionPercentage": 95,
+      "opponent": {
+       "name": "Diego迭戈•GM"
+      },
+      "stars": 1,
+      "trophies": -15
+     },
+     "20261228T200757#8UJPCP8G": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "MOIST"
+      },
+      "stars": 3,
+      "trophies": -40
+     },
+     "20261229T021252#G0QPJQG0": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "本土❤️Bobby"
+      },
+      "stars": 3,
+      "trophies": -40
+     }
+    }
+   },
+   "#YR0YQ08G0": {
+    "attacchi": {
+     "20261228T094059#P9U9GPVUJ": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "Nevin"
+      },
+      "stars": 3,
+      "trophies": 40
+     },
+     "20261228T094912#LRYR90YQP": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "น้องโฟกัส"
+      },
+      "stars": 3,
+      "trophies": 40
+     },
+     "20261228T095449#YGPPC02Y8": {
+      "destructionPercentage": 96,
+      "opponent": {
+       "name": "UNK❄️Jorge iA^"
+      },
+      "stars": 2,
+      "trophies": 31
+     },
+     "20261228T095727#PP0PYGRUV": {
+      "destructionPercentage": 82,
+      "opponent": {
+       "name": "✨Cj⚡️3✨☯️忍天者☯️"
+      },
+      "stars": 2,
+      "trophies": 26
+     },
+     "20261228T100453#LQUYGLVRY": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "[KR] xNeffetZx"
+      },
+      "stars": 3,
+      "trophies": 40
+     },
+     "20261228T101238#PGL0CRRGR": {
+      "destructionPercentage": 77,
+      "opponent": {
+       "name": "✨DAENERYS✨"
+      },
+      "stars": 2,
+      "trophies": 25
+     },
+     "20261228T101850#Y0L2LVRYP": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "MERT 〽️"
+      },
+      "stars": 3,
+      "trophies": 40
+     },
+     "20261228T105145#LPJLJ9GUV": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "Never More"
+      },
+      "stars": 3,
+      "trophies": 40
+     }
+    },
+    "difese": {
+     "20261228T155922#LCVPLQGJ9": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "Bad Horsie"
+      },
+      "stars": 3,
+      "trophies": -40
+     },
+     "20261228T163701#YC90JVUC2": {
+      "destructionPercentage": 87,
+      "opponent": {
+       "name": "DSM♦️M͎A͎Z͎E͎N͎"
+      },
+      "stars": 2,
+      "trophies": -28
+     },
+     "20261228T170719#PUYVJ9J9R": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "yeray"
+      },
+      "stars": 3,
+      "trophies": -40
+     },
+     "20261228T185938#PC0R98V2C": {
+      "destructionPercentage": 69,
+      "opponent": {
+       "name": "Aragorn"
+      },
+      "stars": 2,
+      "trophies": -22
+     },
+     "20261228T215540#Y29VP8QCQ": {
+      "destructionPercentage": 97,
+      "opponent": {
+       "name": "IL KILLER"
+      },
+      "stars": 2,
+      "trophies": -31
+     },
+     "20261229T042714#PUC9UQCCR": {
+      "destructionPercentage": 70,
+      "opponent": {
+       "name": "Empire Taker"
+      },
+      "stars": 1,
+      "trophies": -12
+     }
+    }
+   }
+  },
+  "2026-12-29": {
+   "#2RLRJR2LG": {
+    "attacchi": {
+     "20261229T141446#LRUG229GG": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "KR ✠ 么 し 乇 父 ⋈"
+      },
+      "stars": 3,
+      "trophies": 40
+     },
+     "20261229T151517#G0JL0G2VQ": {
+      "destructionPercentage": 95,
+      "opponent": {
+       "name": "DAENERYS JAGO"
+      },
+      "stars": 1,
+      "trophies": 15
+     },
+     "20261229T151733#9UCJC2U0": {
+      "destructionPercentage": 73,
+      "opponent": {
+       "name": "༒ོ࿆冬天不下雪࿐ོུ"
+      },
+      "stars": 1,
+      "trophies": 13
+     },
+     "20261229T195928#G2UJ0QYC": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "Zach77"
+      },
+      "stars": 3,
+      "trophies": 40
+     },
+     "20261229T202046#Q8Y0PP0U8": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "✨️YK✨️MAHSUN"
+      },
+      "stars": 3,
+      "trophies": 40
+     },
+     "20261229T202455#PQRUR0PPR": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "BH™ HENRIQUE"
+      },
+      "stars": 3,
+      "trophies": 40
+     }
+    },
+    "difese": {
+     "20261229T130907#G0JL0G2VQ": {
+      "destructionPercentage": 59,
+      "opponent": {
+       "name": "DAENERYS JAGO"
+      },
+      "stars": 2,
+      "trophies": -19
+     },
+     "20261229T142805#L98LYUJP8": {
+      "destructionPercentage": 91,
+      "opponent": {
+       "name": "MATADOR✌️HOGIR"
+      },
+      "stars": 2,
+      "trophies": -29
+     },
+     "20261229T153533#Q8Y0PP0U8": {
+      "destructionPercentage": 70,
+      "opponent": {
+       "name": "✨️YK✨️MAHSUN"
+      },
+      "stars": 2,
+      "trophies": -22
+     },
+     "20261229T172158#QU28YY2U": {
+      "destructionPercentage": 99,
+      "opponent": {
+       "name": "Fidibus"
+      },
+      "stars": 2,
+      "trophies": -32
+     },
+     "20261229T234636#8CL9Q02LY": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "『KNH』Pain 火"
+      },
+      "stars": 3,
+      "trophies": -40
+     },
+     "20261230T004547#G2UJ0QYC": {
+      "destructionPercentage": 95,
+      "opponent": {
+       "name": "Zach77"
+      },
+      "stars": 1,
+      "trophies": -15
+     }
+    }
+   },
+   "#98JCUV0C": {
+    "attacchi": {
+     "20261229T110452#Q2LRYQLQ9": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "Ailatannn"
+      },
+      "stars": 3,
+      "trophies": 40
+     },
+     "20261229T110908#28CP8Q9L9": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "DSM♦️ABO BAKR"
+      },
+      "stars": 3,
+      "trophies": 40
+     },
+     "20261229T111207#JQ8RJCRC": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "파극천황"
+      },
+      "stars": 3,
+      "trophies": 40
+     },
+     "20261229T111623#LJ02CYR92": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "RZ-JOJOE"
+      },
+      "stars": 3,
+      "trophies": 40
+     },
+     "20261229T112037#8Y282CCU": {
+      "destructionPercentage": 70,
+      "opponent": {
+       "name": "Play7122"
+      },
+      "stars": 1,
+      "trophies": 12
+     },
+     "20261229T112454#RVQ0PPP9": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "SONIC 2.2"
+      },
+      "stars": 3,
+      "trophies": 40
+     },
+     "20261229T113005#8VUCJ0J9": {
+      "destructionPercentage": 91,
+      "opponent": {
+       "name": "mhmt"
+      },
+      "stars": 2,
+      "trophies": 29
+     },
+     "20261229T113444#YQQYQYGU": {
+      "destructionPercentage": 77,
+      "opponent": {
+       "name": "黄家梁"
+      },
+      "stars": 1,
+      "trophies": 13
+     }
+    },
+    "difese": {
+     "20261229T062617#QPU8GGL2": {
+      "destructionPercentage": 83,
+      "opponent": {
+       "name": "HARI\"s KINGDOM™"
+      },
+      "stars": 1,
+      "trophies": -14
+     },
+     "20261229T070352#PVU28GCGJ": {
+      "destructionPercentage": 98,
+      "opponent": {
+       "name": "Lwcky"
+      },
+      "stars": 2,
+      "trophies": -32
+     },
+     "20261229T081349#CLPQQRLU": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "ʚ J.S. ɞ✨TaKuyo"
+      },
+      "stars": 3,
+      "trophies": -40
+     },
+     "20261229T101429#QYUYC809": {
+      "destructionPercentage": 92,
+      "opponent": {
+       "name": "武士道⭐♛ᴷᶤᶰᵍ Ｍ Ａ Ｘ"
+      },
+      "stars": 2,
+      "trophies": -30
+     },
+     "20261229T102216#9LL02CCY": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "NP Rosinbolle"
+      },
+      "stars": 3,
+      "trophies": -40
+     },
+     "20261229T140346#20Q28LG0Q": {
+      "destructionPercentage": 87,
+      "opponent": {
+       "name": "Guns N' RoseS"
+      },
+      "stars": 1,
+      "trophies": -14
+     },
+     "20261229T232321#GGJYG9QLR": {
+      "destructionPercentage": 93,
+      "opponent": {
+       "name": "Simon"
+      },
+      "stars": 2,
+      "trophies": -30
+     }
+    }
+   },
+   "#9CJRC2CYV": {
+    "attacchi": {
+     "20261229T121358#PV0GCULU": {
+      "destructionPercentage": 82,
+      "opponent": {
+       "name": "ZD.X.✨战"
+      },
+      "stars": 2,
+      "trophies": 26
+     },
+     "20261229T121640#9JLYJ2QV0": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "Hang Kasturi"
+      },
+      "stars": 3,
+      "trophies": 40
+     },
+     "20261229T122007#G2G880LPL": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "Timmerman✨J."
+      },
+      "stars": 3,
+      "trophies": 40
+     },
+     "20261229T130013#8C0JL8LRV": {
+      "destructionPercentage": 97,
+      "opponent": {
+       "name": "Rest〆"
+      },
+      "stars": 2,
+      "trophies": 31
+     },
+     "20261229T130434#LVR8GY9PR": {
+      "destructionPercentage": 75,
+      "opponent": {
+       "name": "☆yuuwa☆"
+      },
+      "stars": 2,
+      "trophies": 24
+     },
+     "20261229T130731#LQYQ9RJ2G": {
+      "destructionPercentage": 85,
+      "opponent": {
+       "name": "VLK-/THOR"
+      },
+      "stars": 2,
+      "trophies": 27
+     },
+     "20261229T131114#G029U88V2": {
+      "destructionPercentage": 78,
+      "opponent": {
+       "name": "⇠♕☆爪ㄖ尺卩卄乇ㄩ丂☆♕⇢"
+      },
+      "stars": 2,
+      "trophies": 25
+     },
+     "20261229T131437#GP0LRL2LU": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "✰HNW♥Xuan Dat♥✰"
+      },
+      "stars": 3,
+      "trophies": 40
+     }
+    },
+    "difese": {
+     "20261229T055218#G0Q09JLGP": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "不要打我的村莊"
+      },
+      "stars": 3,
+      "trophies": -40
+     },
+     "20261229T060251#LGPULYU9": {
+      "destructionPercentage": 98,
+      "opponent": {
+       "name": "ponlew"
+      },
+      "stars": 2,
+      "trophies": -32
+     },
+     "20261229T071345#YG9YVJ2PU": {
+      "destructionPercentage": 64,
+      "opponent": {
+       "name": "けいすけ美人局"
+      },
+      "stars": 2,
+      "trophies": -20
+     },
+     "20261229T100011#90PUQL00J": {
+      "destructionPercentage": 73,
+      "opponent": {
+       "name": "G!B Fear"
+      },
+      "stars": 2,
+      "trophies": -23
+     },
+     "20261229T121844#VJ8JUVU": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "Angela⚜️™️"
+      },
+      "stars": 3,
+      "trophies": -40
+     },
+     "20261229T180548#G0U22UJ2": {
+      "destructionPercentage": 97,
+      "opponent": {
+       "name": "ς๏๏ђץ"
+      },
+      "stars": 1,
+      "trophies": -15
+     },
+     "20261229T214150#CGCRP822": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "LOA「⫶」Flash『♕』"
+      },
+      "stars": 3,
+      "trophies": -40
+     },
+     "20261230T014703#29R0929Q": {
+      "destructionPercentage": 76,
+      "opponent": {
+       "name": "Mr.AL"
+      },
+      "stars": 1,
+      "trophies": -13
+     }
+    }
+   },
+   "#9UGYYLP2": {
+    "attacchi": {
+     "20261229T082220#YLYQVCCU": {
+      "destructionPercentage": 81,
+      "opponent": {
+       "name": "⭐️Immortel⭐️"
+      },
+      "stars": 2,
+      "trophies": 26
+     },
+     "20261229T082828#892Q22CP": {
+      "destructionPercentage": 85,
+      "opponent": {
+       "name": "Passolargo"
+      },
+      "stars": 2,
+      "trophies": 27
+     },
+     "20261229T083204#22P098CU2": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "☀️Pyro☀️"
+      },
+      "stars": 3,
+      "trophies": 40
+     },
+     "20261229T083554#LLPY9UJLY": {
+      "destructionPercentage": 91,
+      "opponent": {
+       "name": "2L4S NoxX"
+      },
+      "stars": 2,
+      "trophies": 29
+     },
+     "20261229T083913#2R8Q0299G": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "DT⚡BATAINEH ™"
+      },
+      "stars": 3,
+      "trophies": 40
+     },
+     "20261229T084224#GRPCQGV8": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "ANL ⚡️ LUFFY ☠️"
+      },
+      "stars": 3,
+      "trophies": 40
+     },
+     "20261229T134759#GLV2GLP2J": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "우럭군"
+      },
+      "stars": 3,
+      "trophies": 40
+     },
+     "20261229T135119#YQRYPVRC8": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "BS Ghdavid"
+      },
+      "stars": 3,
+      "trophies": 40
+     }
+    },
+    "difese": {
+     "20261229T085924#GPY8GGQC2": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "见识见识MuGI"
+      },
+      "stars": 3,
+      "trophies": -40
+     },
+     "20261229T105007#2R8Q0299G": {
+      "destructionPercentage": 94,
+      "opponent": {
+       "name": "DT⚡BATAINEH ™"
+      },
+      "stars": 2,
+      "trophies": -30
+     },
+     "20261229T115029#LC2YRCPCV": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "개 과 장"
+      },
+      "stars": 3,
+      "trophies": -40
+     },
+     "20261229T120509#8YQVY9QV8": {
+      "destructionPercentage": 98,
+      "opponent": {
+       "name": "⚡⚡ CANER ✨✨☣️"
+      },
+      "stars": 2,
+      "trophies": -32
+     },
+     "20261229T124456#RJVRLR29": {
+      "destructionPercentage": 80,
+      "opponent": {
+       "name": "⚡️IQ⚡️Est➾2003"
+      },
+      "stars": 1,
+      "trophies": -13
+     },
+     "20261229T202032#98L2QUGC": {
+      "destructionPercentage": 92,
+      "opponent": {
+       "name": "Just Drago"
+      },
+      "stars": 2,
+      "trophies": -30
+     },
+     "20261230T045312#UP0GV0Q0": {
+      "destructionPercentage": 81,
+      "opponent": {
+       "name": "aidilamri"
+      },
+      "stars": 2,
+      "trophies": -26
+     }
+    }
+   },
+   "#G80GL0UG": {
+    "attacchi": {
+     "20261229T134250#QRCCL8L0P": {
+      "destructionPercentage": 95,
+      "opponent": {
+       "name": "Serendipity"
+      },
+      "stars": 1,
+      "trophies": 15
+     },
+     "20261229T134559#GC9UP0JJ9": {
+      "destructionPercentage": 77,
+      "opponent": {
+       "name": "SindevilSix"
+      },
+      "stars": 2,
+      "trophies": 25
+     },
+     "20261229T134858#LPVQ8Q828": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "S⚡Y - MORBİUS"
+      },
+      "stars": 3,
+      "trophies": 40
+     },
+     "20261229T135150#2U99JQYU": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "KA3OX"
+      },
+      "stars": 3,
+      "trophies": 40
+     },
+     "20261229T214645#2PLG2PJPR": {
+      "destructionPercentage": 95,
+      "opponent": {
+       "name": "Bismoy"
+      },
+      "stars": 1,
+      "trophies": 15
+     },
+     "20261229T215006#8Q2VP0VU": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "can"
+      },
+      "stars": 3,
+      "trophies": 40
+     },
+     "20261229T215259#RCQU9GVJ": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "말미덕"
+      },
+      "stars": 3,
+      "trophies": 40
+     },
+     "20261229T215655#RUL8009J": {
+      "destructionPercentage": 95,
+      "opponent": {
+       "name": "Natty Boy6"
+      },
+      "stars": 2,
+      "trophies": 31
+     }
+    },
+    "difese": {
+     "20261229T051235#PPULRP0GP": {
+      "destructionPercentage": 89,
+      "opponent": {
+       "name": "99%"
+      },
+      "stars": 2,
+      "trophies": -29
+     },
+     "20261229T052227#L2P0C9L2V": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "Nmhiu_160"
+      },
+      "stars": 3,
+      "trophies": -40
+     },
+     "20261229T073008#L8QVU2VGJ": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "Sung Jin-ohm"
+      },
+      "stars": 3,
+      "trophies": -40
+     },
+     "20261229T093823#2Y02QCVR2": {
+      "destructionPercentage": 61,
+      "opponent": {
+       "name": "RizCartel"
+      },
+      "stars": 2,
+      "trophies": -19
+     },
+     "20261229T105551#89U29QPU": {
+      "destructionPercentage": 91,
+      "opponent": {
+       "name": "GOD'S⚡CANTERO❤️"
+      },
+      "stars": 2,
+      "trophies": -29
+     },
+     "20261229T115114#Q0GGGGV08": {
+      "destructionPercentage": 93,
+      "opponent": {
+       "name": "minhao"
+      },
+      "stars": 2,
+      "trophies": -30
+     },
+     "20261229T143308#P2PGPJY8": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "Abou el sim 91"
+      },
+      "stars": 3,
+      "trophies": -40
+     },
+     "20261230T010916#9PY9289LR": {
+      "destructionPercentage": 92,
+      "opponent": {
+       "name": "江上✨牡丹"
+      },
+      "stars": 1,
+      "trophies": -15
+     }
+    }
+   },
+   "#GCRQYPGG": {
+    "attacchi": {
+     "20261229T145527#22Y2ULG9U": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "Boshi"
+      },
+      "stars": 3,
+      "trophies": 40
+     },
+     "20261229T150011#22U22RRQ8": {
+      "destructionPercentage": 93,
+      "opponent": {
+       "name": "Babarracuda"
+      },
+      "stars": 2,
+      "trophies": 30
+     },
+     "20261229T150427#9GV0YPRY": {
+      "destructionPercentage": 92,
+      "opponent": {
+       "name": "Fron"
+      },
+      "stars": 2,
+      "trophies": 30
+     },
+     "20261229T150852#YR90UCG9G": {
+      "destructionPercentage": 82,
+      "opponent": {
+       "name": "『BRI』ナイフ"
+      },
+      "stars": 2,
+      "trophies": 26
+     },
+     "20261229T151946#99LUVQCRY": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "BLACK GHOST 2"
+      },
+      "stars": 3,
+      "trophies": 40
+     },
+     "20261229T170240#UGC2R8CU": {
+      "destructionPercentage": 98,
+      "opponent": {
+       "name": "AF I Doizy"
+      },
+      "stars": 2,
+      "trophies": 32
+     },
+     "20261229T170723#9Y9RC9V9Q": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "dragon"
+      },
+      "stars": 3,
+      "trophies": 40
+     },
+     "20261229T171240#2CVRRGP9": {
+      "destructionPercentage": 92,
+      "opponent": {
+       "name": "viking"
+      },
+      "stars": 2,
+      "trophies": 30
+     }
+    },
+    "difese": {
+     "20261229T053009#8C9R20Q8": {
+      "destructionPercentage": 74,
+      "opponent": {
+       "name": "MNM"
+      },
+      "stars": 2,
+      "trophies": -24
+     },
+     "20261229T061431#QQV22UR0P": {
+      "destructionPercentage": 71,
+      "opponent": {
+       "name": "MR.788"
+      },
+      "stars": 2,
+      "trophies": -23
+     },
+     "20261229T090931#2R2UJPQ0": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "MEGAN RAIN 22"
+      },
+      "stars": 3,
+      "trophies": -40
+     },
+     "20261229T093921#28VLU292R": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "2L4S Tobik"
+      },
+      "stars": 3,
+      "trophies": -40
+     },
+     "20261229T122706#G90Y9QRLP": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "VNP❤️P.Vĩ"
+      },
+      "stars": 3,
+      "trophies": -40
+     },
+     "20261229T161157#UGPQ8GUP": {
+      "destructionPercentage": 94,
+      "opponent": {
+       "name": "검성"
+      },
+      "stars": 2,
+      "trophies": -30
+     },
+     "20261230T020937#Q2UPUCPRQ": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "™️Vô♦️Tình™️"
+      },
+      "stars": 3,
+      "trophies": -40
+     },
+     "20261230T032025#GJ88QJG8V": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "BitcoinKing"
+      },
+      "stars": 3,
+      "trophies": -40
+     }
+    }
+   },
+   "#L09GVC899": {
+    "attacchi": {
+     "20261229T051919#RG2VU0YC": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "< AG >"
+      },
+      "stars": 3,
+      "trophies": 40
+     },
+     "20261229T052249#8GG0CCPG0": {
+      "destructionPercentage": 78,
+      "opponent": {
+       "name": "SULTAN MIRZA"
+      },
+      "stars": 2,
+      "trophies": 25
+     },
+     "20261229T052556#Q8JUP2PY0": {
+      "destructionPercentage": 86,
+      "opponent": {
+       "name": "remag-T0M"
+      },
+      "stars": 2,
+      "trophies": 28
+     },
+     "20261229T052823#2QUVCJYCC": {
+      "destructionPercentage": 81,
+      "opponent": {
+       "name": "TRR⚔️P.Nikita"
+      },
+      "stars": 2,
+      "trophies": 26
+     },
+     "20261229T053157#9GPUU9L2": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "LS ✧ Mr. 1 ⭐️"
+      },
+      "stars": 3,
+      "trophies": 40
+     },
+     "20261229T053514#GGRCJ0RU": {
+      "destructionPercentage": 98,
+      "opponent": {
+       "name": "SYR 个 ابو نجمة"
+      },
+      "stars": 2,
+      "trophies": 32
+     },
+     "20261229T053832#GGJ2CGVQ2": {
+      "destructionPercentage": 95,
+      "opponent": {
+       "name": "Pure"
+      },
+      "stars": 2,
+      "trophies": 31
+     },
+     "20261229T054127#9RU88LGG2": {
+      "destructionPercentage": 80,
+      "opponent": {
+       "name": "Vestige"
+      },
+      "stars": 2,
+      "trophies": 26
+     }
+    },
+    "difese": {
+     "20261229T060406#RQ298PYR": {
+      "destructionPercentage": 91,
+      "opponent": {
+       "name": "★★★Yun1★★★"
+      },
+      "stars": 2,
+      "trophies": -29
+     },
+     "20261229T082715#9JU2QYJG": {
+      "destructionPercentage": 94,
+      "opponent": {
+       "name": "luc"
+      },
+      "stars": 2,
+      "trophies": -30
+     },
+     "20261229T121923#22QJRGPUY": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "DHAGEY"
+      },
+      "stars": 3,
+      "trophies": -40
+     },
+     "20261229T143531#QY8L0YU9Y": {
+      "destructionPercentage": 85,
+      "opponent": {
+       "name": "Jamestown"
+      },
+      "stars": 2,
+      "trophies": -27
+     },
+     "20261229T155527#8PV22RPYJ": {
+      "destructionPercentage": 65,
+      "opponent": {
+       "name": "Fumiya"
+      },
+      "stars": 2,
+      "trophies": -21
+     },
+     "20261229T181228#2GLCGGVV0": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "zix"
+      },
+      "stars": 3,
+      "trophies": -40
+     },
+     "20261229T182440#2YQLUYG9G": {
+      "destructionPercentage": 96,
+      "opponent": {
+       "name": "♠.POKER.GAMER.♠"
+      },
+      "stars": 1,
+      "trophies": -15
+     },
+     "20261230T042200#28PJR9YUU": {
+      "destructionPercentage": 80,
+      "opponent": {
+       "name": "OF sahara"
+      },
+      "stars": 2,
+      "trophies": -26
+     }
+    }
+   },
+   "#UPUQRCQG": {
+    "attacchi": {
+     "20261229T174815#JVL2YJ9U": {
+      "destructionPercentage": 98,
+      "opponent": {
+       "name": "alpinfrogi"
+      },
+      "stars": 2,
+      "trophies": 32
+     },
+     "20261229T175119#22CUP2U9R": {
+      "destructionPercentage": 78,
+      "opponent": {
+       "name": "Lille Geir"
+      },
+      "stars": 2,
+      "trophies": 25
+     },
+     "20261229T175418#R289Y9QC": {
+      "destructionPercentage": 95,
+      "opponent": {
+       "name": "THS⭐️ OPTIMIZE"
+      },
+      "stars": 2,
+      "trophies": 31
+     },
+     "20261229T175724#LGQ8RC92P": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "GROOT"
+      },
+      "stars": 3,
+      "trophies": 40
+     },
+     "20261229T180037#YQ9Q8QQLV": {
+      "destructionPercentage": 88,
+      "opponent": {
+       "name": "samwell"
+      },
+      "stars": 2,
+      "trophies": 28
+     },
+     "20261229T180330#PLL9U0JRC": {
+      "destructionPercentage": 70,
+      "opponent": {
+       "name": "D R A G О"
+      },
+      "stars": 2,
+      "trophies": 22
+     },
+     "20261229T180636#9QPURJGR": {
+      "destructionPercentage": 74,
+      "opponent": {
+       "name": "F.E⚔️BRENTUS⚔️"
+      },
+      "stars": 2,
+      "trophies": 24
+     },
+     "20261229T180919#YJLRPJU9": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "manowar"
+      },
+      "stars": 3,
+      "trophies": 40
+     }
+    },
+    "difese": {
+     "20261229T072010#Y20GJPQUR": {
+      "destructionPercentage": 90,
+      "opponent": {
+       "name": "✎﹏﹏MSǴ﹏﹏✍"
+      },
+      "stars": 1,
+      "trophies": -14
+     },
+     "20261229T095303#2YG0YV00Y": {
+      "destructionPercentage": 93,
+      "opponent": {
+       "name": "al7aj"
+      },
+      "stars": 2,
+      "trophies": -30
+     },
+     "20261229T103518#QVRJCV20U": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "¥ Häłväřd ¥"
+      },
+      "stars": 3,
+      "trophies": -40
+     },
+     "20261229T130240#Y8CVYUYLL": {
+      "destructionPercentage": 75,
+      "opponent": {
+       "name": "⚡️K1 • MAHDI⚡️"
+      },
+      "stars": 2,
+      "trophies": -24
+     },
+     "20261229T132441#YC020J0RL": {
+      "destructionPercentage": 55,
+      "opponent": {
+       "name": "Schwifty"
+      },
+      "stars": 2,
+      "trophies": -17
+     },
+     "20261229T183402#J0L0RRGJ": {
+      "destructionPercentage": 76,
+      "opponent": {
+       "name": "Easy2remember22"
+      },
+      "stars": 1,
+      "trophies": -13
+     },
+     "20261229T195639#RQY202JL": {
+      "destructionPercentage": 82,
+      "opponent": {
+       "name": "Daryl Lee"
+      },
+      "stars": 2,
+      "trophies": -26
+     },
+     "20261229T201232#882URY2QU": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "Lucky"
+      },
+      "stars": 3,
+      "trophies": -40
+     }
+    }
+   },
+   "#VRJGVURG": {
+    "attacchi": {
+     "20261229T055323#89G2GCYRG": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "DSM♦️oneTIME ᯓ"
+      },
+      "stars": 3,
+      "trophies": 40
+     },
+     "20261229T193958#CRC228R2": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "ART MEYZO"
+      },
+      "stars": 3,
+      "trophies": 40
+     },
+     "20261229T194316#LVCL9PL9L": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "iR"
+      },
+      "stars": 3,
+      "trophies": 40
+     },
+     "20261229T194607#GLVGLJ0GR": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "NFS~AKINCI"
+      },
+      "stars": 3,
+      "trophies": 40
+     },
+     "20261229T195042#L0CQ9GVQL": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "FT⚡Hbas57"
+      },
+      "stars": 3,
+      "trophies": 40
+     },
+     "20261229T195500#PGV29GR8": {
+      "destructionPercentage": 97,
+      "opponent": {
+       "name": "A⚔️K ZAZAHAKSVR"
+      },
+      "stars": 1,
+      "trophies": 15
+     },
+     "20261229T195745#V002QC09": {
+      "destructionPercentage": 66,
+      "opponent": {
+       "name": "Tr0llerschnizel"
+      },
+      "stars": 1,
+      "trophies": 12
+     },
+     "20261229T200036#UC00CRJ0": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "RoMeo⭐️"
+      },
+      "stars": 3,
+      "trophies": 40
+     }
+    },
+    "difese": {
+     "20261229T090210#2LLPPURPU": {
+      "destructionPercentage": 91,
+      "opponent": {
+       "name": "pravin"
+      },
+      "stars": 1,
+      "trophies": -15
+     },
+     "20261229T110754#8VCYCV0GJ": {
+      "destructionPercentage": 76,
+      "opponent": {
+       "name": "Abdallah Sh."
+      },
+      "stars": 1,
+      "trophies": -13
+     },
+     "20261229T121541#GQL2VG0JC": {
+      "destructionPercentage": 95,
+      "opponent": {
+       "name": "跳心"
+      },
+      "stars": 2,
+      "trophies": -31
+     },
+     "20261229T150231#LRGLVC80C": {
+      "destructionPercentage": 93,
+      "opponent": {
+       "name": "you're special"
+      },
+      "stars": 1,
+      "trophies": -15
+     },
+     "20261229T155325#LURR922JY": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "EZ⚡️Chepper⚡️"
+      },
+      "stars": 3,
+      "trophies": -40
+     },
+     "20261229T181200#PUR8YYG9Y": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "Hyun˘"
+      },
+      "stars": 3,
+      "trophies": -40
+     },
+     "20261230T013137#GGPR0VQUC": {
+      "destructionPercentage": 11,
+      "opponent": {
+       "name": "Ayana"
+      },
+      "stars": 0,
+      "trophies": -1
+     }
+    }
+   },
+   "#Y09QRJ0QJ": {
+    "attacchi": {
+     "20261229T142916#QU8PVQG8Y": {
+      "destructionPercentage": 89,
+      "opponent": {
+       "name": "影子"
+      },
+      "stars": 2,
+      "trophies": 29
+     },
+     "20261229T143213#QLY0PUU0": {
+      "destructionPercentage": 98,
+      "opponent": {
+       "name": "Issho"
+      },
+      "stars": 2,
+      "trophies": 32
+     },
+     "20261229T143555#92CQRU0GY": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "DreamOReality"
+      },
+      "stars": 3,
+      "trophies": 40
+     },
+     "20261229T144342#PP8V8C8": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "Baron Underbite"
+      },
+      "stars": 3,
+      "trophies": 40
+     },
+     "20261229T165004#P9CVYL8G2": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "™️RE⚡══ѕιηιѕтєя"
+      },
+      "stars": 3,
+      "trophies": 40
+     },
+     "20261229T165542#GYJQLYLU2": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "ViruZz"
+      },
+      "stars": 3,
+      "trophies": 40
+     },
+     "20261229T173435#2JG2ULYQ0": {
+      "destructionPercentage": 82,
+      "opponent": {
+       "name": "QueenCharge Leo"
+      },
+      "stars": 2,
+      "trophies": 26
+     },
+     "20261229T183429#J9Y9J80L": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "RaNn♥️NDahh"
+      },
+      "stars": 3,
+      "trophies": 40
+     }
+    },
+    "difese": {
+     "20261229T050752#LQJPJRYR": {
+      "destructionPercentage": 78,
+      "opponent": {
+       "name": "Morn"
+      },
+      "stars": 2,
+      "trophies": -25
+     },
+     "20261229T060949#PL8U2VL8P": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "❤️MR❤️MUDASER❤️"
+      },
+      "stars": 3,
+      "trophies": -40
+     },
+     "20261229T071916#QRRQV2GR2": {
+      "destructionPercentage": 99,
+      "opponent": {
+       "name": "Vitalii"
+      },
+      "stars": 2,
+      "trophies": -32
+     },
+     "20261229T074457#2LUGR0202": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "GauravBanna"
+      },
+      "stars": 3,
+      "trophies": -40
+     },
+     "20261229T092312#VRYR8LR8": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "ᴹᴬᴰʀᴀꜰꜰᴀ​⌂ ♱"
+      },
+      "stars": 3,
+      "trophies": -40
+     },
+     "20261229T101933#892L92RP0": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "Spawn"
+      },
+      "stars": 3,
+      "trophies": -40
+     },
+     "20261229T133703#PG8QUJ9QP": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "S H A N N N"
+      },
+      "stars": 3,
+      "trophies": -40
+     },
+     "20261230T025032#YJQQ0JV2Y": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "ᴳᴱ✨F̷H̷E̷A̷R̷"
+      },
+      "stars": 3,
+      "trophies": -40
+     }
+    }
+   },
+   "#Y2R92GV9J": {
+    "attacchi": {
+     "20261229T122130#892L92RP0": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "Spawn"
+      },
+      "stars": 3,
+      "trophies": 40
+     },
+     "20261229T123031#JLY29298": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "matt"
+      },
+      "stars": 3,
+      "trophies": 40
+     },
+     "20261229T130850#8CRL80P8G": {
+      "destructionPercentage": 75,
+      "opponent": {
+       "name": "FelixFH"
+      },
+      "stars": 2,
+      "trophies": 24
+     },
+     "20261229T184929#2008QLUJP": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "Doug"
+      },
+      "stars": 3,
+      "trophies": 40
+     },
+     "20261229T191440#2G22Y0VU2": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "❄️ＷａｓＩｔＡＴｒｉｐｌｅ？"
+      },
+      "stars": 3,
+      "trophies": 40
+     },
+     "20261229T191857#2YUL00VYJ": {
+      "destructionPercentage": 96,
+      "opponent": {
+       "name": "Liam✨"
+      },
+      "stars": 2,
+      "trophies": 31
+     },
+     "20261229T193623#9CYP2UU0R": {
+      "destructionPercentage": 98,
+      "opponent": {
+       "name": "Boi"
+      },
+      "stars": 1,
+      "trophies": 15
+     },
+     "20261229T210343#L0U0YLYUL": {
+      "destructionPercentage": 77,
+      "opponent": {
+       "name": "Tom"
+      },
+      "stars": 1,
+      "trophies": 13
+     }
+    },
+    "difese": {
+     "20261229T064020#92J2CJQ82": {
+      "destructionPercentage": 74,
+      "opponent": {
+       "name": "경아"
+      },
+      "stars": 2,
+      "trophies": -24
+     },
+     "20261229T080319#8VYRUGR8G": {
+      "destructionPercentage": 73,
+      "opponent": {
+       "name": "*MOHSEN*"
+      },
+      "stars": 2,
+      "trophies": -23
+     },
+     "20261229T083806#88CCYL8RV": {
+      "destructionPercentage": 64,
+      "opponent": {
+       "name": "⚡️IQ⚡️ ARKAN!"
+      },
+      "stars": 2,
+      "trophies": -20
+     },
+     "20261229T093150#8YYQGYG2G": {
+      "destructionPercentage": 90,
+      "opponent": {
+       "name": "✮Pinoy✮Magnus✮"
+      },
+      "stars": 2,
+      "trophies": -29
+     },
+     "20261229T134713#2GQUULRL": {
+      "destructionPercentage": 75,
+      "opponent": {
+       "name": "علي العنزي"
+      },
+      "stars": 1,
+      "trophies": -13
+     },
+     "20261229T174016#9JQ8Y2QR": {
+      "destructionPercentage": 70,
+      "opponent": {
+       "name": "Pablo-CR"
+      },
+      "stars": 2,
+      "trophies": -22
+     },
+     "20261229T182118#L2PV8V9LU": {
+      "destructionPercentage": 81,
+      "opponent": {
+       "name": "EPİROC"
+      },
+      "stars": 2,
+      "trophies": -26
+     },
+     "20261229T202438#L9GR2U0Y": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "JustAli"
+      },
+      "stars": 3,
+      "trophies": -40
+     }
+    }
+   },
+   "#YCR2RVJQ": {
+    "attacchi": {
+     "20261229T111739#PJV0Q9928": {
+      "destructionPercentage": 77,
+      "opponent": {
+       "name": "B Tom⭐️TheSKY⭐️"
+      },
+      "stars": 2,
+      "trophies": 25
+     },
+     "20261229T112039#28P00GC2J": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "Dinar iraqi"
+      },
+      "stars": 3,
+      "trophies": 40
+     },
+     "20261229T112549#8CLLY9GGL": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "LMT⚡️PARADOX"
+      },
+      "stars": 3,
+      "trophies": 40
+     },
+     "20261229T113258#208LURYQ9": {
+      "destructionPercentage": 77,
+      "opponent": {
+       "name": "FL • Fr3ddy"
+      },
+      "stars": 2,
+      "trophies": 25
+     },
+     "20261229T113650#YRQPPY0C2": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "Eduard"
+      },
+      "stars": 3,
+      "trophies": 40
+     },
+     "20261229T181640#LLPV8CQQ9": {
+      "destructionPercentage": 82,
+      "opponent": {
+       "name": "Mr Brightside"
+      },
+      "stars": 2,
+      "trophies": 26
+     },
+     "20261229T182000#GYVGYYJJ": {
+      "destructionPercentage": 70,
+      "opponent": {
+       "name": "サマー"
+      },
+      "stars": 1,
+      "trophies": 12
+     },
+     "20261229T182251#9UQUVCG22": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "卄❌卄•ʏᴀᴋᴜᴢᴀ"
+      },
+      "stars": 3,
+      "trophies": 40
+     }
+    },
+    "difese": {
+     "20261229T092911#22UCQYCJG": {
+      "destructionPercentage": 88,
+      "opponent": {
+       "name": "wallace kabyle"
+      },
+      "stars": 2,
+      "trophies": -28
+     },
+     "20261229T094112#2YGL0QC0V": {
+      "destructionPercentage": 90,
+      "opponent": {
+       "name": "ernst;-)"
+      },
+      "stars": 2,
+      "trophies": -29
+     },
+     "20261229T102247#2LRQ2RPLC": {
+      "destructionPercentage": 94,
+      "opponent": {
+       "name": "R5"
+      },
+      "stars": 2,
+      "trophies": -30
+     },
+     "20261229T113047#L9GUVJ2Y0": {
+      "destructionPercentage": 92,
+      "opponent": {
+       "name": "Vn°•°HXG❤❤❤"
+      },
+      "stars": 2,
+      "trophies": -30
+     },
+     "20261229T143551#PGRYGPP0C": {
+      "destructionPercentage": 76,
+      "opponent": {
+       "name": "HeadlessChicken"
+      },
+      "stars": 1,
+      "trophies": -13
+     },
+     "20261229T152526#QCRU8ULG0": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "KingPin"
+      },
+      "stars": 3,
+      "trophies": -40
+     },
+     "20261230T031611#GLLYQP08R": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "쏘옹"
+      },
+      "stars": 3,
+      "trophies": -40
+     },
+     "20261230T035205#QR9JRGQU9": {
+      "destructionPercentage": 96,
+      "opponent": {
+       "name": "Requiem"
+      },
+      "stars": 2,
+      "trophies": -31
+     }
+    }
+   },
+   "#YR0YQ08G0": {
+    "attacchi": {
+     "20261229T095855#URG99UPY": {
+      "destructionPercentage": 69,
+      "opponent": {
+       "name": "BW Fish™️"
+      },
+      "stars": 2,
+      "trophies": 22
+     },
+     "20261229T100241#GU9QRQ8G": {
+      "destructionPercentage": 87,
+      "opponent": {
+       "name": "DSM♦️OTAVIO²"
+      },
+      "stars": 2,
+      "trophies": 28
+     },
+     "20261229T101700#QCL8QGJVJ": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "snupy"
+      },
+      "stars": 3,
+      "trophies": 40
+     },
+     "20261229T102545#U90CRCJ": {
+      "destructionPercentage": 88,
+      "opponent": {
+       "name": "JLuca"
+      },
+      "stars": 2,
+      "trophies": 28
+     },
+     "20261229T104015#QPGR09V8V": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "{_<JФKΞR>_}"
+      },
+      "stars": 3,
+      "trophies": 40
+     },
+     "20261229T110042#QY08RV29V": {
+      "destructionPercentage": 96,
+      "opponent": {
+       "name": "MrÁlöösh7"
+      },
+      "stars": 2,
+      "trophies": 31
+     },
+     "20261229T110606#89CLGGPYU": {
+      "destructionPercentage": 93,
+      "opponent": {
+       "name": "Yunus Clasher"
+      },
+      "stars": 2,
+      "trophies": 30
+     },
+     "20261229T112621#JYCVCQ2G": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "Sgt Almond Milk"
+      },
+      "stars": 3,
+      "trophies": 40
+     }
+    },
+    "difese": {
+     "20261229T051909#9U92PU88J": {
+      "destructionPercentage": 91,
+      "opponent": {
+       "name": "ヅ┃悪党だ✾"
+      },
+      "stars": 2,
+      "trophies": -29
+     },
+     "20261229T070310#Q80V20PJU": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "드안2"
+      },
+      "stars": 3,
+      "trophies": -40
+     },
+     "20261229T084344#G8QLPP8C0": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "노력파"
+      },
+      "stars": 3,
+      "trophies": -40
+     },
+     "20261229T084943#P8PPY8UCL": {
+      "destructionPercentage": 93,
+      "opponent": {
+       "name": "KEVIN SWEGGER"
+      },
+      "stars": 2,
+      "trophies": -30
+     },
+     "20261229T132629#GPU2YUYJC": {
+      "destructionPercentage": 90,
+      "opponent": {
+       "name": "DEST✝️ KiNG"
+      },
+      "stars": 2,
+      "trophies": -29
+     },
+     "20261230T004956#YQ0VV0VQ": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "Jeby"
+      },
+      "stars": 3,
+      "trophies": -40
+     },
+     "20261230T024528#2RRV98GYC": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "Ozzipher"
+      },
+      "stars": 3,
+      "trophies": -40
+     },
+     "20261230T025439#LLQ8CU2V0": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "G!B ✯尸尺口千乇丂丂口尺✯"
+      },
+      "stars": 3,
+      "trophies": -40
+     }
+    }
+   }
+  },
+  "2026-12-30": {
+   "#2RLRJR2LG": {
+    "attacchi": {},
+    "difese": {
+     "20261230T054529#Q9RPPGR29": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "ㅋㅋ❣️"
+      },
+      "stars": 3,
+      "trophies": -40
+     }
+    },
+    "inizio": {
+     "1": 5031
+    }
+   },
+   "#8CCQ92LY2": {
+    "attacchi": {},
+    "difese": {},
+    "inizio": {
+     "0": 5000
+    }
+   },
+   "#98JCUV0C": {
+    "attacchi": {},
+    "difese": {
+     "20261230T075626#UL8JLR2G": {
+      "destructionPercentage": 93,
+      "opponent": {
+       "name": "R a f f a"
+      },
+      "stars": 1,
+      "trophies": -15
+     }
+    },
+    "inizio": {
+     "1": 5022
+    }
+   },
+   "#9CJRC2CYV": {
+    "attacchi": {},
+    "difese": {
+     "20261230T071510#G9RGLQ8YU": {
+      "destructionPercentage": 78,
+      "opponent": {
+       "name": "村庄"
+      },
+      "stars": 2,
+      "trophies": -25
+     }
+    },
+    "inizio": {
+     "1": 5096
+    }
+   },
+   "#9UGYYLP2": {
+    "attacchi": {
+     "20261230T073946#YG2UJJ98J": {
+      "destructionPercentage": 88,
+      "opponent": {
+       "name": "FRON"
+      },
+      "stars": 2,
+      "trophies": 28
+     },
+     "20261230T074248#809G2YL89": {
+      "destructionPercentage": 90,
+      "opponent": {
+       "name": "烤玉米"
+      },
+      "stars": 2,
+      "trophies": 29
+     },
+     "20261230T074622#2UVJJU8RU": {
+      "destructionPercentage": 96,
+      "opponent": {
+       "name": "Baba"
+      },
+      "stars": 2,
+      "trophies": 31
+     },
+     "20261230T075132#P2QG00QUL": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "Raavan"
+      },
+      "stars": 3,
+      "trophies": 40
+     }
+    },
+    "difese": {
+     "20261230T053648#GRURGPULJ": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "oleg"
+      },
+      "stars": 3,
+      "trophies": -40
+     },
+     "20261230T055929#CUCGU8Q8": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "HouseRulez"
+      },
+      "stars": 3,
+      "trophies": -40
+     },
+     "20261230T061805#828P90YRQ": {
+      "destructionPercentage": 77,
+      "opponent": {
+       "name": "Elite⚡️Sakhi"
+      },
+      "stars": 1,
+      "trophies": -13
+     }
+    },
+    "inizio": {
+     "7": 5040
+    }
+   },
+   "#G80GL0UG": {
+    "attacchi": {},
+    "difese": {
+     "20261230T053021#L2P0C9L2V": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "Nmhiu_160"
+      },
+      "stars": 3,
+      "trophies": -40
+     },
+     "20261230T053443#28VP8QRYG": {
+      "destructionPercentage": 94,
+      "opponent": {
+       "name": "ㅤ ㅤ ㅤ ‎‎ ㅤㅤㅤㅤㅤㅤ"
+      },
+      "stars": 2,
+      "trophies": -30
+     },
+     "20261230T062322#QR0CRLLRC": {
+      "destructionPercentage": 85,
+      "opponent": {
+       "name": "HeiSanZhanShen"
+      },
+      "stars": 2,
+      "trophies": -27
+     },
+     "20261230T065257#QQGJCRPU8": {
+      "destructionPercentage": 77,
+      "opponent": {
+       "name": "LaoZhi"
+      },
+      "stars": 1,
+      "trophies": -13
+     },
+     "20261230T075742#8QG8V9P0R": {
+      "destructionPercentage": 82,
+      "opponent": {
+       "name": "☪️ KILIÇASLAN ✭"
+      },
+      "stars": 2,
+      "trophies": -26
+     }
+    },
+    "inizio": {
+     "5": 4964
+    }
+   },
+   "#GCRQYPGG": {
+    "attacchi": {},
+    "difese": {
+     "20261230T063912#2JJ8JQG0Q": {
+      "destructionPercentage": 90,
+      "opponent": {
+       "name": "KHAØS"
+      },
+      "stars": 2,
+      "trophies": -29
+     },
+     "20261230T075154#2YRYGJ09G": {
+      "destructionPercentage": 98,
+      "opponent": {
+       "name": "가끔씩 눈오는 날"
+      },
+      "stars": 2,
+      "trophies": -32
+     }
+    },
+    "inizio": {
+     "2": 5042
+    }
+   },
+   "#GQ8JLLVVP": {
+    "attacchi": {},
+    "difese": {},
+    "inizio": {
+     "0": 5000
+    }
+   },
+   "#L09GVC899": {
+    "attacchi": {
+     "20261230T051111#2JUPVL80L": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "DANCA"
+      },
+      "stars": 3,
+      "trophies": 40
+     },
+     "20261230T051400#9G00V9YYQ": {
+      "destructionPercentage": 86,
+      "opponent": {
+       "name": "⭐️❄️Sandijs⭐️❄️"
+      },
+      "stars": 2,
+      "trophies": 28
+     },
+     "20261230T051720#C2UGGQGG": {
+      "destructionPercentage": 97,
+      "opponent": {
+       "name": "Lucas"
+      },
+      "stars": 2,
+      "trophies": 31
+     },
+     "20261230T052038#8G2L2Q88Y": {
+      "destructionPercentage": 92,
+      "opponent": {
+       "name": "Imi"
+      },
+      "stars": 2,
+      "trophies": 30
+     },
+     "20261230T052343#8C2R89Q0G": {
+      "destructionPercentage": 98,
+      "opponent": {
+       "name": "SOURAV PATIL"
+      },
+      "stars": 2,
+      "trophies": 32
+     },
+     "20261230T052653#YQUCGQQYG": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "与子同袍✨VÉNOM"
+      },
+      "stars": 3,
+      "trophies": 40
+     },
+     "20261230T053006#GYVRJRQ28": {
+      "destructionPercentage": 99,
+      "opponent": {
+       "name": "江上✨槡抚烟娥"
+      },
+      "stars": 2,
+      "trophies": 32
+     },
+     "20261230T053317#VUJ92Y20": {
+      "destructionPercentage": 76,
+      "opponent": {
+       "name": "Prim⁰︎⁰︎⁷︎"
+      },
+      "stars": 2,
+      "trophies": 24
+     }
+    },
+    "difese": {
+     "20261230T075308#GQVUG0JG": {
+      "destructionPercentage": 63,
+      "opponent": {
+       "name": "산골짝적토마"
+      },
+      "stars": 2,
+      "trophies": -20
+     }
+    },
+    "inizio": {
+     "9": 5018
+    }
+   },
+   "#LY2Y22U99": {
+    "attacchi": {},
+    "difese": {},
+    "inizio": {
+     "0": 5000
+    }
+   },
+   "#PJJ29PCYQ": {
+    "attacchi": {},
+    "difese": {},
+    "inizio": {
+     "0": 5000
+    }
+   },
+   "#PQGL0R0L": {
+    "attacchi": {},
+    "difese": {},
+    "inizio": {
+     "0": 5000
+    }
+   },
+   "#PYJ8YVJP8": {
+    "attacchi": {},
+    "difese": {},
+    "inizio": {
+     "0": 5000
+    }
+   },
+   "#UPUQRCQG": {
+    "attacchi": {},
+    "difese": {
+     "20261230T070644#8GJVPUJJ": {
+      "destructionPercentage": 70,
+      "opponent": {
+       "name": "REDLİNE"
+      },
+      "stars": 1,
+      "trophies": -12
+     }
+    },
+    "inizio": {
+     "1": 5030
+    }
+   },
+   "#VRJGVURG": {
+    "attacchi": {
+     "20261230T054945#Y8L9GGLQ0": {
+      "destructionPercentage": 96,
+      "opponent": {
+       "name": "SKyE♦️PRIMO?"
+      },
+      "stars": 2,
+      "trophies": 31
+     }
+    },
+    "difese": {},
+    "inizio": {
+     "1": 4973
+    }
+   },
+   "#Y09QRJ0QJ": {
+    "attacchi": {},
+    "difese": {
+     "20261230T053831#Y8QUY9YJ8": {
+      "destructionPercentage": 98,
+      "opponent": {
+       "name": "THUNDER X"
+      },
+      "stars": 2,
+      "trophies": -32
+     },
+     "20261230T071343#VPGCPQUJ": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "LKSZ I GUVENC"
+      },
+      "stars": 3,
+      "trophies": -40
+     }
+    },
+    "inizio": {
+     "2": 5017
+    }
+   },
+   "#Y2R92GV9J": {
+    "attacchi": {},
+    "difese": {
+     "20261230T070323#YYJCLVQGR": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "TZU NEONiX"
+      },
+      "stars": 3,
+      "trophies": -40
+     },
+     "20261230T082433#QR8L88RLR": {
+      "destructionPercentage": 96,
+      "opponent": {
+       "name": "暴龙 king"
+      },
+      "stars": 2,
+      "trophies": -31
+     }
+    },
+    "inizio": {
+     "2": 5065
+    }
+   },
+   "#YCR2RVJQ": {
+    "attacchi": {},
+    "difese": {
+     "20261230T065806#2U8L9R8P8": {
+      "destructionPercentage": 82,
+      "opponent": {
+       "name": "呼噜龙"
+      },
+      "stars": 2,
+      "trophies": -26
+     },
+     "20261230T071320#RPC9QURJ": {
+      "destructionPercentage": 61,
+      "opponent": {
+       "name": "【地獄】Naraka Ψ"
+      },
+      "stars": 2,
+      "trophies": -19
+     },
+     "20261230T082153#G08CLQ9QG": {
+      "destructionPercentage": 100,
+      "opponent": {
+       "name": "Rose✨七叶"
+      },
+      "stars": 3,
+      "trophies": -40
+     }
+    },
+    "inizio": {
+     "3": 4979
+    }
+   },
+   "#YPU98P9G2": {
+    "attacchi": {},
+    "difese": {},
+    "inizio": {
+     "0": 5000
+    }
+   },
+   "#YR0YQ08G0": {
+    "attacchi": {},
+    "difese": {
+     "20261230T063712#QR2JJQQV": {
+      "destructionPercentage": 97,
+      "opponent": {
+       "name": "Bagan Siapi-api"
+      },
+      "stars": 2,
+      "trophies": -31
+     },
+     "20261230T071212#9PGPQ9CJC": {
+      "destructionPercentage": 89,
+      "opponent": {
+       "name": "『MR』๛ STORM✨"
+      },
+      "stars": 2,
+      "trophies": -29
+     }
+    },
+    "inizio": {
+     "2": 5020
+    }
+   }
+  }
+ },
+ "viste": {
+  "#2RLRJR2LG": "20261230T054529",
+  "#8CCQ92LY2": "20261230T032838",
+  "#98JCUV0C": "20261230T075626",
+  "#9CJRC2CYV": "20261230T071510",
+  "#9UGYYLP2": "20261230T075132",
+  "#G80GL0UG": "20261230T075742",
+  "#GCRQYPGG": "20261230T075154",
+  "#GQ8JLLVVP": "20261230T074343",
+  "#L09GVC899": "20261230T075308",
+  "#LY2Y22U99": "20261230T083513",
+  "#PJJ29PCYQ": "20261230T052316",
+  "#PQGL0R0L": "20261230T072015",
+  "#PYJ8YVJP8": "20261230T041318",
+  "#UPUQRCQG": "20261230T070644",
+  "#VRJGVURG": "20261230T054945",
+  "#Y09QRJ0QJ": "20261230T071343",
+  "#Y2R92GV9J": "20261230T082433",
+  "#YCR2RVJQ": "20261230T082153",
+  "#YPU98P9G2": "20261230T041907",
+  "#YR0YQ08G0": "20261230T071212"
+ }
+}
