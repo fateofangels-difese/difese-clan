@@ -1,12 +1,5 @@
 {
  "battaglie": {
-  "2026-12-22": {
-   "#GQ8JLLVVP": {
-    "attacchi": {},
-    "buco": true,
-    "difese": {}
-   }
-  },
   "2026-12-24": {
    "#2RLRJR2LG": {
     "attacchi": {},
@@ -3812,6 +3805,15 @@
      "0": 5000
     }
    },
+   "#GQ8JLLVVP": {
+    "attacchi": {},
+    "difese": {},
+    "inizio": {
+     "0": 5000
+    }
+   }
+  },
+  "2027-01-01": {
    "#GQ8JLLVVP": {
     "attacchi": {},
     "difese": {},
